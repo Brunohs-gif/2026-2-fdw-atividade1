@@ -1,0 +1,9 @@
+body{
+    background-color: aliceblue;
+    print-color-adjust: economy;
+    font: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+    padding: 10;
+}
